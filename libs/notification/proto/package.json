@@ -1,0 +1,40 @@
+{
+  "name": "@notification/proto",
+  "version": "0.0.1",
+  "private": true,
+  "main": "./src/index.js",
+  "module": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    "./package.json": "./package.json",
+    ".": {
+      "development": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "nx": {
+    "name": "proto-notification",
+    "targets": {
+      "build": {
+        "executor": "@nx/js:tsc",
+        "outputs": [
+          "{options.outputPath}"
+        ],
+        "options": {
+          "outputPath": "libs/notification/proto/dist",
+          "tsConfig": "libs/notification/proto/tsconfig.lib.json",
+          "packageJson": "libs/notification/proto/package.json",
+          "main": "libs/notification/proto/src/index.ts",
+          "assets": [
+            "libs/notification/proto/*.md"
+          ]
+        }
+      }
+    }
+  },
+  "dependencies": {
+    "tslib": "^2.3.0"
+  }
+}

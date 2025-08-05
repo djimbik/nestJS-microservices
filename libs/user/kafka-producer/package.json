@@ -1,0 +1,40 @@
+{
+  "name": "@user/kafka-producer",
+  "version": "0.0.1",
+  "private": true,
+  "main": "./src/index.js",
+  "module": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    "./package.json": "./package.json",
+    ".": {
+      "development": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "nx": {
+    "name": "user-kafka-producer",
+    "targets": {
+      "build": {
+        "executor": "@nx/js:tsc",
+        "outputs": [
+          "{options.outputPath}"
+        ],
+        "options": {
+          "outputPath": "libs/user/kafka-producer/dist",
+          "tsConfig": "libs/user/kafka-producer/tsconfig.lib.json",
+          "packageJson": "libs/user/kafka-producer/package.json",
+          "main": "libs/user/kafka-producer/src/index.ts",
+          "assets": [
+            "libs/user/kafka-producer/*.md"
+          ]
+        }
+      }
+    }
+  },
+  "dependencies": {
+    "tslib": "^2.3.0"
+  }
+}

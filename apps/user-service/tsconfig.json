@@ -1,0 +1,25 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "files": [],
+  "include": [],
+  "references": [
+    {
+      "path": "../../libs/user/kafka-producer"
+    },
+    {
+      "path": "../../libs/user/user"
+    },
+    {
+      "path": "../../libs/user/auth"
+    },
+    {
+      "path": "../../libs/user/database"
+    },
+    {
+      "path": "./tsconfig.app.json"
+    },
+    {
+      "path": "./tsconfig.spec.json"
+    }
+  ]
+}

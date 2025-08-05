@@ -1,0 +1,19 @@
+{
+  "extends": "../../../tsconfig.base.json",
+  "files": [],
+  "include": [],
+  "references": [
+    {
+      "path": "../../kafka-idempotency"
+    },
+    {
+      "path": "../ws"
+    },
+    {
+      "path": "../application"
+    },
+    {
+      "path": "./tsconfig.lib.json"
+    }
+  ]
+}

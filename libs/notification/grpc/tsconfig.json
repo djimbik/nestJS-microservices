@@ -1,0 +1,16 @@
+{
+  "extends": "../../../tsconfig.base.json",
+  "files": [],
+  "include": [],
+  "references": [
+    {
+      "path": "../proto"
+    },
+    {
+      "path": "../application"
+    },
+    {
+      "path": "./tsconfig.lib.json"
+    }
+  ]
+}

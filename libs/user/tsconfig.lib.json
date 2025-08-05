@@ -1,0 +1,6 @@
+{
+  "references": [
+    { "path": "../auth/tsconfig.lib.json" },
+    { "path": "../common/types/tsconfig.lib.json" }
+  ]
+}

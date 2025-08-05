@@ -1,0 +1,40 @@
+{
+  "name": "@kafka/idempotency",
+  "version": "0.0.1",
+  "private": true,
+  "main": "./src/index.js",
+  "module": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    "./package.json": "./package.json",
+    ".": {
+      "development": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "nx": {
+    "name": "kafka-idempotency",
+    "targets": {
+      "build": {
+        "executor": "@nx/js:tsc",
+        "outputs": [
+          "{options.outputPath}"
+        ],
+        "options": {
+          "outputPath": "libs/kafka-idempotency/dist",
+          "tsConfig": "libs/kafka-idempotency/tsconfig.lib.json",
+          "packageJson": "libs/kafka-idempotency/package.json",
+          "main": "libs/kafka-idempotency/src/index.ts",
+          "assets": [
+            "libs/kafka-idempotency/*.md"
+          ]
+        }
+      }
+    }
+  },
+  "dependencies": {
+    "tslib": "^2.3.0"
+  }
+}

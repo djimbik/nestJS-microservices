@@ -16,6 +16,17 @@
     "skipLibCheck": true,
     "strict": true,
     "target": "es2022",
-    "customConditions": ["development"]
+    "customConditions": ["development"],
+
+    // 🔥 корректное место
+//    "baseUrl": ".",
+//    "paths": {
+//      "@user/*": ["libs/user/src/lib/*"],
+//      "@user": ["libs/user"]
+//    },
+
+    // 👇 Обязательные параметры для декораторов
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true
   }
 }

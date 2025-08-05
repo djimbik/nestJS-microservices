@@ -1,0 +1,28 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "files": [],
+  "include": [],
+  "references": [
+    {
+      "path": "../../libs/notification/grpc"
+    },
+    {
+      "path": "../../libs/kafka-idempotency"
+    },
+    {
+      "path": "../../libs/notification/application"
+    },
+    {
+      "path": "../../libs/notification/database"
+    },
+    {
+      "path": "../../libs/notification/kafka"
+    },
+    {
+      "path": "../../libs/notification/ws"
+    },
+    {
+      "path": "./tsconfig.app.json"
+    }
+  ]
+}

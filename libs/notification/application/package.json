@@ -1,0 +1,40 @@
+{
+  "name": "@notification/application",
+  "version": "0.0.1",
+  "private": true,
+  "main": "./src/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    "./package.json": "./package.json",
+    ".": {
+      "development": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "nx": {
+    "name": "notification-application",
+    "targets": {
+      "build": {
+        "executor": "@nx/js:tsc",
+        "outputs": [
+          "{options.outputPath}"
+        ],
+        "options": {
+          "outputPath": "libs/notification/application/dist",
+          "tsConfig": "libs/notification/application/tsconfig.lib.json",
+          "packageJson": "libs/notification/application/package.json",
+          "main": "libs/notification/application/src/index.ts",
+          "assets": [
+            "libs/notification/application/*.md"
+          ]
+        }
+      }
+    }
+  },
+  "dependencies": {
+    "tslib": "^2.3.0"
+  }
+}

@@ -8,6 +8,54 @@
     },
     {
       "path": "./apps/org"
+    },
+    {
+      "path": "./apps/user-service-e2e"
+    },
+    {
+      "path": "./apps/user-service"
+    },
+    {
+      "path": "./libs/user/auth"
+    },
+    {
+      "path": "./libs/user/database"
+    },
+    {
+      "path": "./libs/user"
+    },
+    {
+      "path": "./libs/user/user"
+    },
+    {
+      "path": "./apps/notification-service-e2e"
+    },
+    {
+      "path": "./apps/notification-service"
+    },
+    {
+      "path": "./libs/notification/database"
+    },
+    {
+      "path": "./libs/notification/ws"
+    },
+    {
+      "path": "./libs/notification/kafka"
+    },
+    {
+      "path": "./libs/notification/application"
+    },
+    {
+      "path": "./libs/user/kafka-producer"
+    },
+    {
+      "path": "./libs/kafka-idempotency"
+    },
+    {
+      "path": "./libs/notification/proto"
+    },
+    {
+      "path": "./libs/notification/grpc"
     }
   ]
 }
